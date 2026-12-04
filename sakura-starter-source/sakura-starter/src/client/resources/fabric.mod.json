@@ -1,0 +1,5 @@
+{ "schemaVersion":1, "id":"sakura", "version":"${version}", "name":"SAKURA CLIENT",
+  "description":"Lightweight cherry-blossom PvP practice client.", "environment":"client",
+  "entrypoints":{"client":["dev.sakura.SakuraClient"]},
+  "mixins":["sakura.mixins.json"],
+  "depends":{"fabricloader":">=0.17.0","minecraft":"~1.21.11","fabric-api":"*"} }
